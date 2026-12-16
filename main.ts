@@ -1,4 +1,6 @@
 // Fastest Log Secret Redactor — @berkahmuse entry.
+// Revision note: marker-gated key pass and @-anchored email pass keep the
+// transform linear on long word runs; card pass uses digit-explicit regex.
 // makefun anchor 6caac4d50ece295abce755b7193ffcb6aa19cfc7 round 34880532
 //
 // Semantics are exactly, in order:
