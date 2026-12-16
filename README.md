@@ -1,6 +1,8 @@
 # Fastest Log Secret Redactor: Mask PII & Keys
 
 [![make.fun](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f.svg)](https://make.fun/c/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f)
+[![rank](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/berkahmuse/redact0111-berkahmuse/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f)
+[![reward](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/berkahmuse/redact0111-berkahmuse/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f)
 ![Node.js 22](https://img.shields.io/badge/node-22-green)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
